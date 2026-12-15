@@ -24,9 +24,8 @@ Based in Kolkata, India. I work mainly in **Python**, **TypeScript** and
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[idea-atlas](https://github.com/adineo-cmd/idea-atlas)** | An atlas of global problems, solved discoveries and undiscovered ideas, refreshed every six hours. | Astro, Python |
-| **[open-discovery-lab](https://github.com/adineo-cmd/open-discovery-lab)** | Original research lab: clean-room RE of Android blobs, sky-survey mining, and a discovery engine for open problems. | Python |
 | **[open-research-lab](https://github.com/adineo-cmd/open-research-lab)** | Mathematics and public-data research with reproducible scripts and certificates — grid Ramsey minima, Gaia DR3 mining. | Python |
+| **[open-device](https://github.com/adineo-cmd/open-device)** | Firmware & blob research for every device class — phones, TVs, SBCs, devkits. | HTML, Firmware |
 | **[openstock](https://github.com/adineo-cmd/openstock)** | Clean-room, token-driven reimplementation of OEM Android skins. Spec-first, original assets only. | Kotlin |
 | **[HumanWeb](https://github.com/adineo-cmd/HumanWeb)** | A human-curated map of the web — eleven directory sources, one tab each, never mixed. | Python, Astro |
 | **[unbuilt](https://github.com/adineo-cmd/unbuilt)** | A census of human making: 180 ideas across 12 fields — already built, half-built, not built yet. | HTML |
@@ -39,7 +38,6 @@ Static, searchable sites. No accounts, no tracking.
 | --- | --- | --- |
 | **[library](https://github.com/adineo-cmd/library)** | A browsable map of human knowledge — fields, domains, learning paths. | [open](https://adineo-cmd.github.io/library/) |
 | **[compass](https://github.com/adineo-cmd/compass)** | Step-by-step career roadmaps for non-tech fields. | [open](https://adineo-cmd.github.io/compass/) |
-| **[treehouse](https://github.com/adineo-cmd/treehouse)** | The shared front door for Library and Compass. | [open](https://adineo-cmd.github.io/treehouse/) |
 | **[interactive-science](https://github.com/adineo-cmd/interactive-science)** | Physics, chemistry, biology and math on one Astro engine. | [open](https://adineo-cmd.github.io/interactive-science/) |
 | **[law-simplified](https://github.com/adineo-cmd/law-simplified)** | Plain-English Indian law guides — refunds, deposits, wages, FIRs, cyber fraud. | [open](https://adineo-cmd.github.io/law-simplified/) |
 | **[longevity-protocol](https://github.com/adineo-cmd/longevity-protocol)** | An evidence-graded operating manual for one body, with a live calculator. | [open](https://adineo-cmd.github.io/longevity-protocol/) |
@@ -56,7 +54,7 @@ Static, searchable sites. No accounts, no tracking.
 - **[agentic-workflow](https://github.com/adineo-cmd/agentic-workflow)** — harness-agnostic agentic coding setup: rules, agents, skills and MCP wiring.
 - **[dotfiles](https://github.com/adineo-cmd/dotfiles)** — portable bash-core dotfiles for Linux, macOS and WSL, zero-dependency install.
 - **[dir825g1-openwrt](https://github.com/adineo-cmd/dir825g1-openwrt)** — OpenWrt port for the D-Link DIR-825 G1, with flash-format RE and tooling.
-- **[librephone-blob-research](https://github.com/adineo-cmd/librephone-blob-research)** — clean-room RE of Android blobs for the FSF's LibrePhone initiative.
+- **[open-device](https://github.com/adineo-cmd/open-device)** — open-source firmware & blob research for every device class: phones, TVs, SBCs, devkits (formerly librephone-blob-research).
 
 ## GitHub stats
 
@@ -66,6 +64,19 @@ Static, searchable sites. No accounts, no tracking.
 [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adineo-cmd&layout=compact&hide_border=true&theme=transparent&langs_count=8)](https://github.com/adineo-cmd?tab=repositories)
 
 </div>
+
+## Follow me
+
+- **GitHub** — [adineo-cmd](https://github.com/adineo-cmd) (main) · [adineo-cmd2](https://github.com/adineo-cmd2) (alt)
+- **LinkedIn** — [aditya-yadav-cmd](https://www.linkedin.com/in/aditya-yadav-cmd/)
+- **HackerEarth** — [theadityayadav107](https://www.hackerearth.com/@theadityayadav107/)
+- **Unstop** — [adityyad40188](https://unstop.com/u/adityyad40188)
+- **Devpost** — [theadityayadav107](https://devpost.com/theadityayadav107)
+- **Personal site** — [adineo-cmd.github.io/personal](https://adineo-cmd.github.io/personal/) · [Neocities mirror](https://adineo.neocities.org/)
+
+Occasional posts about shipped projects also go out through the automation in
+[scripts/social-post](https://github.com/adineo-cmd/personal/tree/main/scripts/social-post)
+(Discord, Reddit, X, YouTube, Instagram) — a few times a month, no spam.
 
 ## Elsewhere
 
